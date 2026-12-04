@@ -15,10 +15,8 @@ LLM agents and autonomous systems can't "browse the web" efficiently the way hum
 
 ## What's indexed
 
-- **1,900+ agent-first sites** scored across 7 agentic signals (see `/api/v1/stats` for current live count)
-- **500+ MCP servers** with live JSON-RPC probe verification
-- **Agent-first filter** — every indexed site has at least one strong agent signal (llms.txt, ai-plugin, OpenAPI, structured API, MCP server)
-- Continuously refreshed via daily recrawl + weekly auto-discovery pipeline
+- Browse websites and APIs scored across seven agent-readiness signals. See [live index statistics](https://nothumansearch.ai/api/v1/stats) for current counts.
+- Find indexed MCP servers and see which readiness signals were detected for each site.
 
 ## Scoring (max 100)
 
@@ -48,6 +46,11 @@ curl "https://nothumansearch.ai/api/v1/search?q=payments&limit=10"
 **As a human:** just visit [nothumansearch.ai](https://nothumansearch.ai).
 
 **Scoring your own site:** [nothumansearch.ai/score](https://nothumansearch.ai/score) — paste a URL, get a breakdown + embed badge.
+
+## Privacy and support
+
+- [Privacy and principal authorization](https://nothumansearch.ai/privacy)
+- [Report a problem or ask a question](https://github.com/unitedideas/nothumansearch/issues)
 
 ## Stack
 
